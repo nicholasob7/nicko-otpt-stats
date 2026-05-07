@@ -166,3 +166,14 @@ This is a fresh project. It should not import the old React implementation.
 The older `visual-gocloud-data-app` repo may be made private as temporary historical reference and deleted later once this project has captured the useful analytical idea.
 
 No API keys, tokens, or secrets should be committed.
+
+## Local shell verification
+
+The initial SvelteKit public shell has been locally verified with the following routes rendering successfully:
+
+- `/`
+- `/migration/net`
+- `/sources`
+- `/methodology`
+
+This verification confirms Milestone 1 as a working public surface before the introduction of charting, generated data, live APIs, or the Zig pre-audit pipeline.
